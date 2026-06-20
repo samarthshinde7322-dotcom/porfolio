@@ -1,0 +1,402 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+   body{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    width: 100%;
+}
+
+
+.navbar{
+   
+    width:100%;
+    margin:20px auto;
+    padding:20px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+   background-color: black;
+ 
+}
+
+.logo{
+      font-family: "Orbitron", sans-serif;
+     font-weight:400;
+    color:white;
+    font-size:30px;
+  
+}
+.logo:hover{
+    transition: .3s;
+    transform:scale(1.1);
+    text-shadow: 0px 0px 50px rgb(237, 182, 15) ;
+   
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:50px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    transition:.3s;
+    text-shadow: 0px 0px 50px rgb(237, 182, 15);
+    transform: scale(1.1);
+    color:rgb(237, 182, 15);
+}
+
+.SecBody{
+     background-image: url("download.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 110vhs;
+      height: 80vh; 
+    
+      box-shadow:0 0 110px gray;
+}
+
+
+
+.mainSection{
+    display: flex;
+    justify-content: space-evenly;
+    font-family: "Orbitron", sans-serif;
+    font-weight:400;
+    width: 100%;
+}
+
+.sec1{
+  
+      font-family: "Orbitron", sans-serif;
+    text-align:left;
+    margin-left: 40px;
+    margin-top: 150px;
+    padding-right: 800px;
+    color: white;
+}
+.sec2{
+     font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     
+}
+.sec3{
+     font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     margin-top: 20px;
+}
+.BTN1{
+    font-family: "Orbitron", sans-serif;
+     font-weight:400;
+    text-align:left;
+    margin-left: 70px;
+    margin-top: 150px;
+    color: white;
+}
+.BTN2{
+    background-color: rgb(237, 182, 15);
+    margin-top: 10px;
+     margin-left: 55px;
+   padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    font-weight:bold;
+}
+.BTN2:hover{
+   transition:.3s;
+    transform:scale(1.1);
+    box-shadow: 2px 2px 110px  rgb(237, 182, 15);
+}
+.BTN{
+    display: flex;
+    justify-content: space-evenly;
+      font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     width: 100%;
+     margin-top: 150px;
+}
+.sec5{
+   font-family: "Orbitron", sans-serif;
+    text-align:left;
+    margin-left: 40px;
+    margin-top: 50px;
+    padding-right: 800px;
+    color: white;
+   
+}
+
+.social{
+    margin-top: 50px;
+    text-align: right;
+    margin-right: 50px;
+    color: white;
+    
+   
+}
+.social1{
+    display: flex;
+    font-family: "Syne Mono", monospace;
+    margin-bottom: 10px;
+
+}
+
+.social i{
+    color:  rgb(199, 193, 193);
+    font-size: 30px;
+   
+    cursor: pointer;
+}
+
+.social i:hover{
+    box-shadow: 2px 5px 50px rgb(237, 182, 15);
+    transform: scale(1.1);
+     
+    color: 2px 2px 4px gray;
+}
+
+
+/* section 2 */
+
+
+
+
+.SecBody1{
+    display: flex;
+   
+     background-image: url("download (7).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 110vhs;
+      height: 100vh;
+    box-shadow: 2px 2px 50px  rgb(0, 0, 0);
+}
+
+
+.skills-section{
+    text-align: center;
+    min-height:100vh;
+    position:relative;
+    color:white;
+    padding:80px;
+}
+
+.skills-title{
+     font-family: "Orbitron", sans-serif;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+.skills-row{
+    display:flex;
+    justify-content: center;
+    gap:40px;
+     margin-top: 20vh;
+    width:100%;
+}
+
+.skill-box{
+    width:140px;
+    height:140px;
+   
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+     
+
+    border:1px solid rgba(255,255,255,0.2);
+    
+
+    border-radius:20px;
+
+    transition:.3s;
+   
+}
+
+.skill-box i{
+    
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.skill-box span{
+    font-size:18px;
+}
+
+.skill-box:hover{
+    transform:translateY(-8px);
+    border-color:#0037ff;
+    box-shadow:0 0 110px rgba(15, 71, 241, 0.575);
+}
+
+/* Interest Section */
+
+.bottom-info{
+  
+
+    display: flex;
+    
+    
+    margin-top: 15vh;
+    gap: 50vh;
+
+    color: white;
+}
+
+
+
+.info-card h3{
+    margin-bottom: 20px;
+    color: #f1c40f;
+      font-family: "Orbitron", sans-serif;
+    border-bottom: 2px solid #f1c40f;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.info-card p{
+    margin: 10px 0;
+    
+}
+
+.hobby-icons{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.hobby-icons div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.hobby-icons i{
+    font-size: 28px;
+    color:rgb(237, 182, 15);
+}
+.hobby-icons i:hover{
+  box-shadow: 2px 5px 50px rgb(237, 182, 15);
+   transform: scale(1.1);
+}
+
+
+
+
+
+.SecBody2{
+  
+   
+     background-image: url("download (1).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 110vhs;
+      height: 100vh;
+    box-shadow: 2px 2px 50px  rgb(0, 0, 0);
+        margin-top: 150px;
+
+}
+.AboutMe{
+    font-family: "Orbitron", sans-serif;
+    text-align:left;
+    margin-left: 40px;
+    color: white;
+  
+}
+.AboutMe1{
+     font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     margin-top: 150px;
+     padding-top: 150px;
+     
+}
+.AboutMe2{
+    width:35%;
+     font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     margin-top: 50px;
+}
+
+.contact{
+     font-family: "Orbitron", sans-serif;
+     font-weight:400;
+     margin-top: 18vh;
+
+}
+.LASTBTN{
+     background-color: rgb(237, 182, 15);
+
+     margin-left: 55px;
+   padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    font-weight:bold;
+}
+.LASTBTN:hover{
+   transition:.3s;
+    transform:scale(1.1);
+    box-shadow: 2px 2px 110px  rgb(237, 182, 15);
+}
+.contactlist{
+    margin-top: 10px;
+     margin-left: 85px;
+     margin-bottom: 100px;
+}
+.contactlist i:hover{
+   transition: .3s;
+   transform: scale(1.1);
+   text-shadow: 2px 2px 5px;
+}
+.contactlist1 i{
+    font-size: 28px;
+    color:rgb(68, 255, 0);
+    margin-bottom: 8px;
+}
+.contactlist2 i{
+    font-size: 28px;
+    color:rgb(0, 119, 255);
+       margin-bottom: 8px;
+}
+.contactlist3 i{
+    font-size: 28px;
+       margin-bottom: 8px;
+        background: linear-gradient(
+        45deg,
+        #FEDA75,
+        #FA7E1E,
+        #D62976,
+        #962FBF,
+        #4F5BD5
+        )
+        
+        
+}
+.contactlist4 i{
+    font-size: 28px;
+    color:rgb(255, 255, 255);
+       margin-bottom: 8px;
+}
