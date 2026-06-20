@@ -64,11 +64,11 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .SecBody{
-     background-image: url("download.jpg");
+     background-image: url("./download.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 110vhs;
+    min-height: 110vh;
       height: 80vh; 
     
       box-shadow:0 0 110px gray;
@@ -183,7 +183,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 .SecBody1{
     display: flex;
    
-     background-image: url("download (1).jpg");
+     background-image: url("./download-1.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
